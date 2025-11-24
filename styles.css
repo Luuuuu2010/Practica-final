@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+  box-sizing: border-box;
+}
+
+:root{
+  --accent: #e2def3d3;
+  --max-width: 1100px;
+  --card-width: 420px;
+}
+
+body{
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #160168;
+}
+
+
+.header{
+  position: relative;
+  min-height: 70vh;
+}
+
+
+.header .fondo{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.espacio{
+  width: 100%;
+  padding: 28px 18px;
+}
+
+
+.nav{
+  max-width: var(--max-width);
+  margin: 0 auto 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo{
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: var(--accent);
+}
+
+.menu{
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+
+.header-content{
+  max-width: var(--max-width);
+  margin: 24px auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.texto-area{
+  flex: 1 1 380px;
+  min-width: 260px;
+}
+
+.header-content h1{
+  font-size: 2.6rem;
+  margin: 0 0 10px;
+  color: #e2def3d3;
+}
+
+.header-content p{
+  font-size: 1.05rem;
+  margin: 0 0 14px;
+  max-width: 520px;
+  color: #e2def3d3;
+}
+
+
+.form{
+  width: var(--card-width);
+  background: #160168;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 8px 20px rgba(252, 232, 17, 0.681);
+}
+
+.form1{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.actividad span{
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+  color: rgb(249, 224, 4);
+}
+
+.elegir span{
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+  color: rgb(249, 224, 4);
+}
+
+input, select{
+  padding: 10px;
+  border: 1px solid #d8e20d;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+}
+
+
+.boton{
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(45, 45, 111);
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.reglas{
+  max-width: var(--max-width);
+  margin: 30px auto;
+  padding: 0 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.recormendaciones{
+  flex: 1 1 260px;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px #160168;
+  background: white;
+  color: #160168;
+}
+
+
+.footer{
+  text-align: center;
+  padding: 24px;
+  color: #868282;
+}
